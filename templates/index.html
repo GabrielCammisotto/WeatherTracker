@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Météo</title>
+</head>
+<body>
+    <h1>Météo à Paris</h1>
+
+    {% if erreur %}
+        <p>{{ erreur }}</p>
+    {% else %}
+        <p>{{ description }}</p>
+        <p>Température : {{ temperature }} °C</p>
+        <p>Vent : {{ vent }} km/h</p>
+    {% endif %}
+</body>
+</html>
